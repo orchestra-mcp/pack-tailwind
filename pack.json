@@ -1,0 +1,14 @@
+{
+    "name": "orchestra-mcp/pack-tailwind",
+    "description": "Tailwind CSS v4 — utility-first styling, responsive design, dark mode, and component patterns",
+    "version": "0.1.0",
+    "type": "pack",
+    "license": "MIT",
+    "stacks": ["react", "typescript", "php"],
+    "contents": {
+        "skills": ["tailwindcss"],
+        "agents": ["tailwind-designer"],
+        "hooks": []
+    },
+    "tags": ["tailwind", "css", "styling", "responsive", "dark-mode", "ui"]
+}
